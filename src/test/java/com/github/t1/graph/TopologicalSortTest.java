@@ -3,13 +3,14 @@ package com.github.t1.graph;
 import static com.github.t1.graph.GraphConditions.*;
 import static org.assertj.core.api.Assertions.*;
 
-import org.junit.*;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.Test;
 
 public class TopologicalSortTest {
 
     private final Graph<String> graph = new Graph<>();
 
-    @After
+    @AfterEach
     public void after() {
         assertThat(graph).has(noMarks);
     }

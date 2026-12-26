@@ -3,7 +3,7 @@ package com.github.t1.graph;
 import static com.github.t1.graph.GraphConditions.*;
 import static org.assertj.core.api.Assertions.*;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 public class GraphBuildingTest {
     @Test
